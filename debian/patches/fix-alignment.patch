@@ -1,0 +1,20 @@
+--- a/src/catch2/benchmark/catch_constructor.hpp
++++ b/src/catch2/benchmark/catch_constructor.hpp
+@@ -18,7 +18,7 @@
+     namespace Benchmark {
+         namespace Detail {
+             template <typename T, bool Destruct>
+-            struct ObjectStorage
++            struct alignas(alignof(T)) ObjectStorage
+             {
+                 ObjectStorage() = default;
+ 
+@@ -67,7 +67,7 @@
+ #    pragma GCC diagnostic pop
+ #endif
+ 
+-                alignas( T ) unsigned char data[sizeof( T )]{};
++                alignas( alignof(T) ) unsigned char data[sizeof( T )]{};
+             };
+         } // namespace Detail
+ 

@@ -1,0 +1,2 @@
+upstream_Use-isatty-when-using-GNU-libc.patch
+fix-alignment.patch
