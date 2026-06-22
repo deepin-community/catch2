@@ -1,0 +1,3 @@
+Tests: SelfTest
+Depends: cmake, pkgconf, make, g++, libcatch2-dev
+Restrictions: allow-stderr

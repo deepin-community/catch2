@@ -1,0 +1,5 @@
+usr/include/
+usr/lib/
+usr/share/Catch2/
+usr/share/doc/libcatch2-dev/
+usr/share/pkgconfig/
